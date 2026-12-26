@@ -72,7 +72,7 @@ jobs:
         run: uv sync --frozen --no-dev
 
       - name: Login as agent delivery identity
-        uses: azure/login@a641126d1b8aa4d1fa005f4f92df94a3a4c4c906
+        uses: azure/login@dd104cccd42cbd608de2c6d3d0c5822097a29b4e
         with:
           client-id: ${{ vars.AZURE_AGENT_DELIVERY_CLIENT_ID }}
           tenant-id: ${{ vars.AZURE_TENANT_ID }}
